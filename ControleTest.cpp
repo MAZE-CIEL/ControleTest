@@ -7,8 +7,11 @@
 #include "Fct.h"
 #include <iostream>
 
+using namespace std;
+
 int main()
 {
-    std::cout << "Controle 1\n";
+	cout << "Controle 1\n";
+	AgeValide(1000);
 }
 
